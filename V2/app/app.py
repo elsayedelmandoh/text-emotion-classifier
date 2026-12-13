@@ -48,7 +48,7 @@ def main():
 
     # Title and description
     st.title("Emotion Classifier")
-    st.write("Enter a sentence to predict its sentiment.")
+    st.write("Enter a sentence to predict its emotion.")
 
     # Text input
     text_input = st.text_input("Enter a text:")
