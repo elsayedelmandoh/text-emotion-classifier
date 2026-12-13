@@ -1,22 +1,37 @@
-# sentiment_analysis
+# Emotion Classifier
 
-Sentiment classification of short social-media text into negative, neutral or positive. Built as a Nile University NLP course project, then extended to compare a classical pipeline against a deep learning model on the same data.
+Three-way classification of short social-media text into negative, neutral or positive, comparing a classical TF-IDF and Naive Bayes pipeline against an LSTM on the same splits.
 
-## What it does
+## Table of Contents
+* Overview
+* Key Features
+* Results
+* Setup
+* Project Structure
+* Contributing
+* License
+* Author
 
-A sentence goes in, one of three classes comes out. Two approaches are trained and evaluated on the same splits:
+## Overview
+* Problem: a keyword list cannot reliably score sentiment, and the dataset labels every post with one of nine emotions, so those nine have to be folded into the three classes the app answers in.
+* Goal: find out whether a tuned classical pipeline or a small LSTM does better, with both trained and scored on the same splits.
+* Solution: NLTK cleaning (non-alphabetic characters removed, tokenised, stopwords dropped, stemmed and lemmatised), RandomOverSampler for the class imbalance, and TF-IDF features. The baseline is Multinomial Naive Bayes with the vectoriser and classifier tuned by RandomizedSearchCV. The comparison is a bidirectional LSTM over Keras tokeniser and padded sequences: Embedding, Bidirectional, Dropout, three Dense layers, 20 epochs with Adam and categorical cross-entropy.
+* Results: Naive Bayes reaches 94% on validation and 91% on test; the LSTM reaches 92% and 93%. The LSTM is two points ahead on test, and the confusion matrices show where each one loses.
+* Status: a Streamlit app serves the trained Naive Bayes pipeline: a sentence in, the class and its probability out.
 
-- TF-IDF vectorisation followed by Multinomial Naive Bayes, with hyperparameters chosen by RandomizedSearchCV.
-- An LSTM in TensorFlow/Keras: Embedding, Bidirectional, Dropout, three Dense layers, trained for 20 epochs with Adam and categorical cross-entropy.
+## Key Features
+* Two models on one 70/15/15 split, so the comparison is like for like.
+* Hyperparameters chosen by RandomizedSearchCV for the vectoriser and the classifier, not left at defaults.
+* Class balancing with RandomOverSampler, with the before and after plots kept in results/.
+* A confusion matrix and a classification report for each model on validation and on test.
+* A Streamlit app that returns the predicted class with the probability behind it.
+* The whole study in notebook.ipynb, plus the two earlier versions in V1/ and V2/.
 
-Results as reported in `info/Documentation.pdf`, on the validation and test splits:
-
+## Results
 | Model | Validation | Test |
 | --- | --- | --- |
 | TF-IDF + Multinomial Naive Bayes | 94% | 91% |
-| LSTM | 92% | 93% |
-
-The confusion matrices and classification reports behind those numbers are in `results/`, for each model on each split.
+| Bidirectional LSTM | 92% | 93% |
 
 ## Data
 
@@ -31,7 +46,7 @@ cd V2/app
 python -m streamlit run app.py
 ```
 
-It loads `V2/models/pipeline_tfidf_nb_30_may_2023.pkl` by a relative path, so run it from inside `V2/app`. It needs streamlit, joblib, nltk, pandas, scikit-learn, seaborn and matplotlib; the repo has no requirements file. Screenshots of each screen are in `V2/app/`.
+It loads `V2/models/pipeline_tfidf_nb_30_may_2023.pkl` by a relative path, so run it from inside `V2/app`. It needs streamlit, joblib, nltk, pandas, scikit-learn, seaborn and matplotlib; `requirements.txt` lists them. Screenshots of each screen are in `V2/app/`.
 
 ## Notebooks
 
@@ -54,6 +69,10 @@ It loads `V2/models/pipeline_tfidf_nb_30_may_2023.pkl` by a relative path, so ru
 | `notebook.ipynb` | The full machine learning and deep learning notebook |
 
 The READMEs inside `V1/` and `V2/` quote the accuracy each version reported at the time (95% and 93%, Naive Bayes only); the table above is the documented result for both models.
+
+## License
+
+MIT. See `LICENSE`.
 
 ## Author
 

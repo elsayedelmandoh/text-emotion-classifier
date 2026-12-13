@@ -44,10 +44,10 @@ def predict_sentiment(text):
 # Define the main function for the Streamlit app
 def main():
     # Set Streamlit app title and layout
-    st.set_page_config(page_title="Sentiment Analysis", layout="centered")
+    st.set_page_config(page_title="Emotion Classifier", layout="centered")
 
     # Title and description
-    st.title("Sentiment Analysis")
+    st.title("Emotion Classifier")
     st.write("Enter a sentence to predict its sentiment.")
 
     # Text input
