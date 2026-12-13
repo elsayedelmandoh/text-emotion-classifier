@@ -6,9 +6,10 @@ Three-way classification of short social-media text into negative, neutral or po
 * Overview
 * Key Features
 * Results
-* Setup
-* Project Structure
-* Contributing
+* Data
+* Run the app
+* Notebooks
+* What each folder holds
 * License
 * Author
 
