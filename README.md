@@ -2,6 +2,10 @@
 
 Three-way classification of short social-media text into negative, neutral or positive, comparing a classical TF-IDF and Naive Bayes pipeline against an LSTM on the same splits.
 
+## Demo
+
+Also on YouTube: [text-emotion-classifier - emotion classifier demo](https://youtu.be/FmcfYYellTQ).
+
 ## Table of Contents
 * Overview
 * Key Features
