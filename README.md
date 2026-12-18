@@ -1,5 +1,8 @@
 # Emotion Classifier
 
+> **Model on Hugging Face:** [elsayedelmandoh/text-emotion-classifier](https://huggingface.co/elsayedelmandoh/text-emotion-classifier) - the trained bidirectional LSTM, a model card with the run's accuracy, and the code to load it.
+
+
 Three-way classification of short social-media text into negative, neutral or positive, comparing a classical TF-IDF and Naive Bayes pipeline against an LSTM on the same splits.
 
 ## Demo
