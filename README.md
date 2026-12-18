@@ -58,6 +58,7 @@ It loads `V2/models/pipeline_tfidf_nb_30_may_2023.pkl` by a relative path, so ru
 - `notebook.ipynb` — the full study: preprocessing, the Naive Bayes pipeline, the LSTM, and the evaluation of both.
 - `V1/main.ipynb` — the first version, Naive Bayes only.
 - `V2/main.ipynb` — the final version, Naive Bayes only, and the notebook that produced the shipped model.
+- Kaggle notebook: https://www.kaggle.com/code/elsayedelmandoh/emotion-classification-tfidf-vs-lstm — the same TF-IDF Naive Bayes and bidirectional LSTM comparison, published on Kaggle.
 
 ## What each folder holds
 
