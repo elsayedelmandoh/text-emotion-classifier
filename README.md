@@ -1,7 +1,5 @@
 # Emotion Classifier
 
-Weights & Biases: [emotion-classification-tfidf-vs-lstm](https://forge.coreweave.com/wandb/elsayedelmandoh7/emotion-classification-tfidf-vs-lstm) - the logged run.
-
 > **Model on Hugging Face:** [elsayedelmandoh/text-emotion-classifier](https://huggingface.co/elsayedelmandoh/text-emotion-classifier) - the trained bidirectional LSTM, a model card with the run's accuracy, and the code to load it.
 
 
@@ -64,6 +62,8 @@ It loads `V2/models/pipeline_tfidf_nb_30_may_2023.pkl` by a relative path, so ru
 - `V1/main.ipynb` — the first version, Naive Bayes only.
 - `V2/main.ipynb` — the final version, Naive Bayes only, and the notebook that produced the shipped model.
 - Kaggle notebook: https://www.kaggle.com/code/elsayedelmandoh/emotion-classification-tfidf-vs-lstm — the same TF-IDF Naive Bayes and bidirectional LSTM comparison, published on Kaggle.
+
+Weights & Biases: [emotion-classification-tfidf-vs-lstm](https://forge.coreweave.com/wandb/elsayedelmandoh7/emotion-classification-tfidf-vs-lstm) - the logged run.
 
 ## What each folder holds
 
