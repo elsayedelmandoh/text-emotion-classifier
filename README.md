@@ -1,5 +1,7 @@
 # Emotion Classifier
 
+Weights & Biases: [emotion-classification-tfidf-vs-lstm](https://forge.coreweave.com/wandb/elsayedelmandoh7/emotion-classification-tfidf-vs-lstm) - the logged run.
+
 > **Model on Hugging Face:** [elsayedelmandoh/text-emotion-classifier](https://huggingface.co/elsayedelmandoh/text-emotion-classifier) - the trained bidirectional LSTM, a model card with the run's accuracy, and the code to load it.
 
 
